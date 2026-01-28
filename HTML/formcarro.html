@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de ingreso</title>
+</head>
+<body>
+
+<form class="formulario" action="#" method="GET">
+    <h2>Formulario de ingreso</h2><br>
+    <br>
+
+    <label>Propietario</label>
+    <input type="text" name="propietario">
+    <br>
+
+    <label>Placa</label>   
+    <input type="text" name="placa">
+    <br>
+
+    <label>Marca</label>
+    <select name="marca">
+        <option value="">-- Selecciona --</option><br>
+        <option value="vw">VW</option><br>
+        <option value="bmw">BMW</option><br>
+        <option value="toyota">Toyota</option><br>
+        <option value="ford">Ford</option><br>
+    </select>
+<br>
+    <label>Modelo</label>
+    <input type="text" name="modelo">
+    <br>
+
+    <label>Tipo de servicio:</label>
+    <div class="servicios">
+        <label><input type="checkbox" name="servicio[]" value="aceite"> Aceite</label><br>
+        <label><input type="checkbox" name="servicio[]" value="balanceo"> Balanceo</label><br>
+        <label><input type="checkbox" name="servicio[]" value="alineo"> Alineo</label><br>
+        <label><input type="checkbox" name="servicio[]" value="lavado"> Lavado</label><br>
+    </div>
+    <br>
+
+    <label>Servicio:</label>
+    <div class="radios">
+        <label><input type="radio" name="tipo_servicio" value="publico"> Público</label><br>
+        <label><input type="radio" name="tipo_servicio" value="privado"> Privado</label><br>
+    </div>
+    <br>
+
+    <button type="submit">Enviar</button>
+</form>
+
+</body>
+</html>

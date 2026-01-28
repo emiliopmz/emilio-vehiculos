@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo HTML5</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <h1>Enlaces rápidos</h1>
+
+    <ul>
+        <li>
+            <a href="https://mail.google.com" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Gmail" width="50">
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" width="50">
+            </a>
+        </li>
+
+        <li>
+            <a href="https://www.youtube.com" target="_blank">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube" width="80">
+            </a>
+        </li>
+    </ul>
+
+    <h2>Tipo de cambio</h2>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Moneda</th>
+                <th>Compra (MXN)</th>
+                <th>Venta (MXN)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Dólar (USD)</td>
+                <td>$17.60</td>
+                <td>$18.50</td>
+            </tr>
+
+            <tr>
+                <td>Quetzal (GTQ)</td>
+                <td>$2.32</td>
+                <td>$2.32</td>
+            </tr>
+        </tbody>
+    </table>
+<h1> Formulario de Registro </h1>
+<form action="control.html" method="get">
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required><br><br>
+
+    <label for="email">Correo Electrónico:</label><br>
+    <input type="email" id="email" name="email" placeholder="@Tu correo electrónico" required><br><br>
+
+    <label for="password">Contraseña:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+    <br>
+    <label for="Carrera"> Selecciona tu carrera </label> <br>
+    <input type="radio" name=" Carrera " value="Sistemas"> Sistemas <br>
+    <input type="radio" name=" Carrera " value="Industrial"> Industrial <br>
+    <input type="radio" name=" Carrera " value="Mecatronica"> Mecatronica <br>
+    <br>
+
+
+    <label for="promedio"> Selecciona tu nivel academico </label> <br>
+    <input type="radio" name=" promedio "> Excelencia <br>
+    <input type="radio" name=" promedio "> Normal <br>
+    <input type="radio" name=" promedio "> Regular <br>
+    <br>
+
+    <label for="boleta  "> Sube tus Calificaciones </label><br>
+    <input type="file" id="boleta" name="boleta"><br><br>
+    <br>
+
+    <label for="Comentarios "> Deja tu firma </label><br>
+    <br>
+    <textarea id="Comentarios" name="Comentarios" rows="4" cols="50" placeholder="Escribe aqui..."></textarea><br><br>
+    <br>
+    <laber for="seleccion" name="seleccion"> Selecciona tu Pais </label> <br>
+    <select id="seleccion" name="seleccion">
+        <option value ="" disabled selected> -- Selecciona tu Pais -- </option>
+        <option value="Mexico"> México </option>
+        <option value="Guatemala"> Guatemala </option>
+        <option value="El Salvador"> El Salvador </option>
+        <option value="Honduras"> Honduras </option>
+        <option value="Nicaragua"> Nicaragua </option>
+    
+
+
+    <input type="submit" value="Registrarse">
+    <input type="reset" value="Cancelar">
+</form>
+</body>
+</html>
